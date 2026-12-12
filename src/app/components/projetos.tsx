@@ -18,7 +18,7 @@ export default function Projetos() {
           <ProjetoCard
             titulo="Sistema CRUD PHP"
             descricao="Um sistema completo de cadastro e gerenciamento de informações usando PHP, MySQL e Bootstrap."
-            link="https://github.com/MarlonVictorr/PSG_CAP_202209"
+            link="https://github.com/MarlonVictorr/CarrinhoPHP"
           />
           <ProjetoCard
             titulo="Consumo de API com C#"
